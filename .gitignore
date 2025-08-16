@@ -1,0 +1,12 @@
+# Ignore compiled Python files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environment
+.venv/
+
+# Ignore sensitive environment variables
+.env
+
+# Ignore Porcupine keyword file
+hey-friday_en_windows_v3_0_0.ppn
